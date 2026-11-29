@@ -1,5 +1,6 @@
 package spring.project.scratch.Controller;
 
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import spring.project.scratch.Entity.Student;
 import spring.project.scratch.Service.StudentService;
@@ -36,5 +37,10 @@ public class StudentController {
         return studentService.getAllStudents();
     }
 
+    @PostMapping("/post")
+    public ResponseEntity<String> addStu(@RequestBody Student s){
+        studentService.saveStudent(s);
+        return ResponseEntity.status(201).body("student created response entity");
+    }
 
 }
