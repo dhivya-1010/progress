@@ -2,6 +2,7 @@ package spring.project.scratch.Controller;
 
 import org.springframework.web.bind.annotation.*;
 import spring.project.scratch.Entity.Student;
+import spring.project.scratch.Repository.Repo;
 
 import java.util.ArrayList;
 import java.util.List;

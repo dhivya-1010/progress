@@ -1,6 +1,11 @@
 package spring.project.scratch.Entity;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
 public class Student {
+    @Id
     private int id;
     private String firstName;
     private String lastName;
@@ -9,6 +14,9 @@ public class Student {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
+    }
+
+    public Student() {
     }
 
     public int getId() {
